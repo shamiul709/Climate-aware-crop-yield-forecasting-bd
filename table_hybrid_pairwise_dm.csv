@@ -1,0 +1,9 @@
+comparison,DM_stat,DM_p
+Hybrid vs GBM ensemble,-3.48,0.0005
+Hybrid vs CNN-LSTM,-0.547,0.5841
+Hybrid vs LSTM,-2.397,0.0165
+Hybrid vs GRU,-4.618,0.0
+Hybrid vs XGBoost,-3.669,0.0002
+Hybrid vs CatBoost,-2.856,0.0043
+Hybrid vs Random Forest,-4.44,0.0
+Hybrid vs Linear Regression,-12.303,0.0

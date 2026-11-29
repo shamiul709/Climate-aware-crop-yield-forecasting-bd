@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+notebooks/rosafi_thesis/
+*.pdf
+power_daily_*.json
+.DS_Store
